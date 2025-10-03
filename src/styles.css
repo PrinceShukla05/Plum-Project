@@ -1,0 +1,155 @@
+:root {
+  --bg: #779479;
+  --card: #f6f2f2;
+  --accent: #5d301d;
+  --muted: #0a0a0a;
+  --text: #0e0f0f;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #d0cbcb 0%, #335c80 100%);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px
+}
+
+.app {
+  width: 100%;
+  max-width: 880px;
+  background: var(--card);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.6)
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--accent), #818cf8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px
+}
+
+.topic-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--text)
+}
+
+.topic-btn.active {
+  border-color: var(--accent);
+  box-shadow: 0 6px 20px rgba(96, 165, 250, 0.08)
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.02);
+  padding: 18px;
+  border-radius: 10px
+}
+
+.loader {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 12px
+}
+
+.loader>i {
+  display: block;
+  height: 100%;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, var(--accent));
+  animation: load 1.2s infinite
+}
+
+@keyframes load {
+  0% {
+    transform: translateX(-100%)
+  }
+
+  100% {
+    transform: translateX(300%)
+  }
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px
+}
+
+.opt {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  cursor: pointer
+}
+
+.opt.selected {
+  background: rgba(96, 165, 250, 0.12);
+  border-color: rgba(96, 165, 250, 0.28)
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px
+}
+
+.progress {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 12px
+}
+
+.progress>i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  width: 0%
+}
+
+.result {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 12px
+}
+
+.small {
+  color: var(--muted);
+  font-size: 13px
+}
